@@ -82,8 +82,14 @@ class X1RslRlOnPolicyRunnerAmpCfg(RslRlOnPolicyRunnerCfg):
     }
     policy = RslRlPpoActorCriticCfg(
         init_noise_std=1.0,
-        actor_hidden_dims=[512, 256, 128],
-        critic_hidden_dims=[512, 256, 128],
+        # v94 (RECORD_BOOK 12.15, audit lever 1 "network capacity"): env
+        # knobs, default byte-identical [512,256,128]; v94 dose 1024,512,256
+        # (3.0x params) from scratch -- the only untested lever family the
+        # audit names as the suspected bottleneck.
+        actor_hidden_dims=[int(d) for d in __import__("os").environ.get(
+            "X1_ACTOR_HIDDEN", "512,256,128").split(",")],
+        critic_hidden_dims=[int(d) for d in __import__("os").environ.get(
+            "X1_CRITIC_HIDDEN", "512,256,128").split(",")],
         actor_obs_normalization=True,
         critic_obs_normalization=True,
         activation="elu",
