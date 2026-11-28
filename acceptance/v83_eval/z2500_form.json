@@ -1,0 +1,212 @@
+[
+ {
+  "log": "acceptance/v83_eval/z2500_walk10.npz",
+  "frames": 600,
+  "metrics": {
+   "L_stance_n": 387,
+   "L_sole_tilt_med": 0.5697531456661745,
+   "L_sole_tilt_p95": 10.366153043227389,
+   "L_tip_med": 0.18016972901606998,
+   "L_toe_out_med": 6.737935470172853,
+   "L_toe_out_p95": 0.03276393121372051,
+   "L_swing_tilt_p95": 17.361206746457018,
+   "L_hip_pitch_mean": 13.55469160172313,
+   "L_hip_pitch_p2p": 89.67025439918442,
+   "L_hip_pitch_ap95": 50.87492786052866,
+   "L_hip_roll_mean": 4.23046783119458,
+   "L_hip_roll_p2p": 15.235311096006503,
+   "L_hip_roll_ap95": 11.768389930564075,
+   "L_hip_yaw_mean": -2.300745575699961,
+   "L_hip_yaw_p2p": 65.9975672374302,
+   "L_hip_yaw_ap95": 30.954438717634634,
+   "L_ankle_roll_mean": -1.7302158250242579,
+   "L_ankle_roll_p2p": 14.4325000851142,
+   "L_ankle_roll_ap95": 5.49555375976879,
+   "L_ankle_pitch_mean": -17.53774587754282,
+   "L_ankle_pitch_p2p": 45.23094436330609,
+   "L_ankle_pitch_ap95": 29.940970215576936,
+   "L_shoulder_pitch_mean": -9.400107394946842,
+   "L_shoulder_pitch_p2p": 65.43890329202917,
+   "L_shoulder_pitch_ap95": 31.86128962096604,
+   "L_shoulder_roll_mean": -15.64295643713238,
+   "L_shoulder_roll_p2p": 27.561462652079477,
+   "L_shoulder_roll_ap95": 25.00997340853408,
+   "L_shoulder_yaw_mean": -5.659859351174377,
+   "L_shoulder_yaw_p2p": 76.04630479262906,
+   "L_shoulder_yaw_ap95": 24.18176267752668,
+   "L_elbow_pitch_mean": 46.34569613961593,
+   "L_elbow_pitch_p2p": 65.33075246945505,
+   "L_elbow_pitch_ap95": 61.48740113017859,
+   "L_lift_ratio": 5.885685814626318,
+   "R_stance_n": 371,
+   "R_sole_tilt_med": 0.4188106163583064,
+   "R_sole_tilt_p95": 12.874454390563953,
+   "R_tip_med": -0.02120812385939515,
+   "R_toe_out_med": 5.920946377883324,
+   "R_toe_out_p95": 9.077838624431713,
+   "R_swing_tilt_p95": 22.300900660538915,
+   "R_hip_pitch_mean": -15.501276177106496,
+   "R_hip_pitch_p2p": 93.58231596057844,
+   "R_hip_pitch_ap95": 55.60469725849525,
+   "R_hip_roll_mean": -2.333849269498588,
+   "R_hip_roll_p2p": 20.773891448455892,
+   "R_hip_roll_ap95": 11.687847072554202,
+   "R_hip_yaw_mean": 6.519680849360391,
+   "R_hip_yaw_p2p": 68.04938792439064,
+   "R_hip_yaw_ap95": 34.62576835032275,
+   "R_ankle_roll_mean": 0.05378283556282696,
+   "R_ankle_roll_p2p": 18.11222673064134,
+   "R_ankle_roll_ap95": 3.3490019581681247,
+   "R_ankle_pitch_mean": -18.719451135027867,
+   "R_ankle_pitch_p2p": 31.449054507755985,
+   "R_ankle_pitch_ap95": 27.959050328484626,
+   "R_shoulder_pitch_mean": -8.428934440030107,
+   "R_shoulder_pitch_p2p": 80.67156283972702,
+   "R_shoulder_pitch_ap95": 36.382167247197586,
+   "R_shoulder_roll_mean": -18.154860395418538,
+   "R_shoulder_roll_p2p": 30.888344688729035,
+   "R_shoulder_roll_ap95": 24.57547717529778,
+   "R_shoulder_yaw_mean": -35.55039696682411,
+   "R_shoulder_yaw_p2p": 84.48003320302871,
+   "R_shoulder_yaw_ap95": 59.6304892624252,
+   "R_elbow_pitch_mean": 28.565454775203712,
+   "R_elbow_pitch_p2p": 42.25590844928047,
+   "R_elbow_pitch_ap95": 38.40883265048928,
+   "R_lift_ratio": 4.504804320980234,
+   "sep_ankle_p50": 0.26634067079398827,
+   "sep_ankle_p90": 0.3128415418205831,
+   "sep_p50": 0.2663175871362361,
+   "sep_p90": 0.3163236188573416
+  },
+  "form_gate": {
+   "verdict": "FAIL",
+   "fails": [
+    "L_hip_yaw_ap95",
+    "R_hip_yaw_ap95",
+    "R_shoulder_yaw_mean"
+   ],
+   "checks": {
+    "L_sole_tilt_med": {
+     "val": 0.57,
+     "thr": 10.0,
+     "pass": true
+    },
+    "L_sole_tilt_p95": {
+     "val": 10.37,
+     "thr": 30.0,
+     "pass": true
+    },
+    "L_toe_out_med": {
+     "val": 6.74,
+     "thr": 15.0,
+     "pass": true
+    },
+    "L_toe_out_p95": {
+     "val": 0.03,
+     "thr": 35.0,
+     "pass": true
+    },
+    "L_hip_yaw_mean": {
+     "val": 2.3,
+     "thr": 12.0,
+     "pass": true
+    },
+    "L_hip_yaw_ap95": {
+     "val": 30.95,
+     "thr": 30.0,
+     "pass": false
+    },
+    "L_hip_roll_mean": {
+     "val": 4.23,
+     "thr": 10.0,
+     "pass": true
+    },
+    "L_shoulder_pitch_mean": {
+     "val": 9.4,
+     "thr": 25.0,
+     "pass": true
+    },
+    "L_shoulder_roll_mean": {
+     "val": 15.64,
+     "thr": 20.0,
+     "pass": true
+    },
+    "L_shoulder_yaw_mean": {
+     "val": 5.66,
+     "thr": 15.0,
+     "pass": true
+    },
+    "L_elbow_pitch_ap95": {
+     "val": 61.49,
+     "thr": 70.0,
+     "pass": true
+    },
+    "R_sole_tilt_med": {
+     "val": 0.42,
+     "thr": 10.0,
+     "pass": true
+    },
+    "R_sole_tilt_p95": {
+     "val": 12.87,
+     "thr": 30.0,
+     "pass": true
+    },
+    "R_toe_out_med": {
+     "val": 5.92,
+     "thr": 15.0,
+     "pass": true
+    },
+    "R_toe_out_p95": {
+     "val": 9.08,
+     "thr": 35.0,
+     "pass": true
+    },
+    "R_hip_yaw_mean": {
+     "val": 6.52,
+     "thr": 12.0,
+     "pass": true
+    },
+    "R_hip_yaw_ap95": {
+     "val": 34.63,
+     "thr": 30.0,
+     "pass": false
+    },
+    "R_hip_roll_mean": {
+     "val": 2.33,
+     "thr": 10.0,
+     "pass": true
+    },
+    "R_shoulder_pitch_mean": {
+     "val": 8.43,
+     "thr": 25.0,
+     "pass": true
+    },
+    "R_shoulder_roll_mean": {
+     "val": 18.15,
+     "thr": 20.0,
+     "pass": true
+    },
+    "R_shoulder_yaw_mean": {
+     "val": 35.55,
+     "thr": 15.0,
+     "pass": false
+    },
+    "R_elbow_pitch_ap95": {
+     "val": 38.41,
+     "thr": 70.0,
+     "pass": true
+    },
+    "sep_p50": {
+     "val": 0.2663,
+     "thr": 0.33,
+     "pass": true
+    },
+    "sep_p90": {
+     "val": 0.3163,
+     "thr": 0.38,
+     "pass": true
+    }
+   }
+  }
+ }
+]
